@@ -5,10 +5,10 @@ public class PrimeOrNot {
         System.out.println("Welcome to Our Program of Is Prime our Not");
         Scanner sc = new Scanner(System.in);
         int IsPrime = sc.nextInt();
-        for(int i = 2;i < IsPrime;i++){
-            if(Isprime % i == 0){
-
-            }
-        }
+//        for(int i = 2;i < IsPrime;i++){
+//            if(Isprime % i == 0){
+//
+//            }
+//        }
     }
 }

@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Practice {
+public class Calculator {
     static void main(String[] args) {
         System.out.println("Hello Rahul Saini ");
         Scanner sc = new Scanner(System.in);
